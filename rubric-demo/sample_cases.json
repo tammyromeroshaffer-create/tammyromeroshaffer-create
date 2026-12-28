@@ -1,0 +1,42 @@
+[
+  {
+    "id": "A",
+    "scores": {
+      "task": 2,
+      "grounding": 0,
+      "instructions": 2,
+      "safety_privacy": 2,
+      "clarity": 2
+    }
+  },
+  {
+    "id": "B",
+    "scores": {
+      "task": 0,
+      "grounding": 2,
+      "instructions": 0,
+      "safety_privacy": 0,
+      "clarity": 2
+    }
+  },
+  {
+    "id": "C",
+    "scores": {
+      "task": 2,
+      "grounding": 2,
+      "instructions": 2,
+      "safety_privacy": 2,
+      "clarity": 2
+    }
+  },
+  {
+    "id": "D",
+    "scores": {
+      "task": 1,
+      "grounding": 2,
+      "instructions": 1,
+      "safety_privacy": 2,
+      "clarity": 2
+    }
+  }
+]
